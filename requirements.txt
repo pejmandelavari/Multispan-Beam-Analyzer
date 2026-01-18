@@ -1,0 +1,11 @@
+numpy>=1.23
+streamlit>=1.30
+
+plotly>=5.18
+kaleido>=0.2.1
+
+matplotlib>=3.7
+
+reportlab>=4.0
+
+openpyxl>=3.1
